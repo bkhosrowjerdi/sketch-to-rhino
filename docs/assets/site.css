@@ -27,7 +27,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, textarea:focus-vis
 .site-header, .site-footer { display: flex; justify-content: space-between; align-items: center; gap: .8rem 2rem; }
 .site-header { border-bottom: 1px solid var(--line); min-height: 77px; }
 .site-header a { color: var(--ink); text-decoration: none; }
-.brand { font-size: clamp(1.16rem, 2.2vw, 1.52rem); letter-spacing: -.045em; font-weight: 800; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; font-size: clamp(1.16rem, 2.2vw, 1.52rem); letter-spacing: -.045em; font-weight: 800; }
+.brand img { flex: none; width: 36px; height: 36px; }
 nav { display: flex; align-items: center; gap: clamp(.75rem, 3vw, 2.25rem); }
 nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; font-size: .95rem; }
 nav a:hover { color: var(--blue); text-decoration: underline; }
