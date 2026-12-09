@@ -8,6 +8,8 @@ title: Sketch to Rhino
 
 Turn a sketch photo or a set of architectural drawings into an editable concept model in Rhino. Keep the traced curves on their own layers so you can revisit the drawing as the design changes.
 
+<p><a id="open-install-guide" href="install.txt" style="display:inline-block;padding:.65rem 1rem;border-radius:.375rem;background:#075d67;color:#fff;font-weight:600">Open the Codex installation guide</a></p>
+
 ## Install in Codex
 
 In **Codex Desktop**, open a local chat, copy the message below, and paste it into the chat. Codex will add the GitHub marketplace and install Sketch to Rhino.
@@ -18,7 +20,7 @@ In **Codex Desktop**, open a local chat, copy the message below, and paste it in
 <span id="copy-codex-status" role="status"></span>
 <script src="assets/copy-install.js" defer></script>
 
-[View the installation instructions](install.txt). Windows and Rhino 8 are required for the modeling workflow. If the Rhino connection needs setup, use [McNeel’s Codex guide](https://mcneel.github.io/RhinoAI/docs/getting-started/codex/).
+Windows and Rhino 8 are required for the modeling workflow. If the Rhino connection needs setup, use [McNeel’s Codex guide](https://mcneel.github.io/RhinoAI/docs/getting-started/codex/).
 
 ## From sketch to model
 
