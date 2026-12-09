@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn architectural sketches into editable concept models in Rhino. Browse real projects and install Sketch to Rhino in Codex.">
+  <title>Sketch to Rhino</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/copy-install.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="shell site-header">
+    <a class="brand" href="./">Sketch to Rhino</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#install-in-codex">Install</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="intro">
+      <div>
+        <h1 id="intro">Turn a sketch into a Rhino model.</h1>
+        <p>Translate architectural sketches into editable 3D concepts with a Codex plugin for Rhino.</p>
+        <a class="button" href="#install-in-codex">Install in Codex <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="hero-image" src="assets/projects/twin-gable-model.webp" width="1680" height="1383" alt="Twin timber gables with open framing and steps in a Rhino model" fetchpriority="high">
+    </section>
+    <section class="shell projects" id="projects" aria-labelledby="work-title">
+      <h2 id="work-title">See the workflow.</h2>
+      <article class="study">
+        <div>
+          <h3>Twin Gable</h3>
+          <p>A front elevation sets out the paired rooflines and entrances. The Rhino study explores their depth, framing and entry steps.</p>
+        </div>
+        <div>
+          <div class="comparison">
+            <figure>
+              <img class="wide-drawing" src="assets/projects/twin-gable-drawing.webp" width="1100" height="498" loading="lazy" alt="Line drawing of two gabled front elevations with trees at either side">
+              <figcaption>Elevation sketch</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/projects/twin-gable-model.webp" width="1680" height="1383" loading="lazy" alt="Perspective view of the paired gables, frames and site steps">
+              <figcaption>Rhino model</figcaption>
+            </figure>
+          </div>
+          <details class="playback">
+            <summary>Watch the Twin Gable model in Rhino <span>21 sec</span></summary>
+            <video class="twin-video" controls playsinline preload="none" poster="assets/projects/twin-gable-playback.webp" aria-label="Twin Gable Rhino model playback">
+              <source src="assets/projects/twin-gable-playback.mp4" type="video/mp4">
+              <a href="assets/projects/twin-gable-playback.mp4">Open the Twin Gable video</a>
+            </video>
+          </details>
+        </div>
+      </article>
+      <article class="study">
+        <div>
+          <h3>Triangular Pavilion</h3>
+          <p>Intersecting lines establish the sloped roof and central wall. The model shows how those planes meet in three dimensions.</p>
+        </div>
+        <div>
+          <div class="comparison">
+            <figure>
+              <img src="assets/projects/triangular-drawing.webp" width="1050" height="1050" loading="lazy" alt="White line diagram of the triangular pavilion and its central wall">
+              <figcaption>Section sketch</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/projects/triangular-model.webp" width="1050" height="1050" loading="lazy" alt="White three-dimensional pavilion with two sloped surfaces and a central wall">
+              <figcaption>Rhino model</figcaption>
+            </figure>
+          </div>
+          <details class="playback">
+            <summary>Watch the pavilion turntable <span>11 sec</span></summary>
+            <video controls playsinline preload="none" poster="assets/projects/triangular-playback.webp" aria-label="Triangular Pavilion model turntable">
+              <source src="assets/projects/triangular-playback.mp4" type="video/mp4">
+              <a href="assets/projects/triangular-playback.mp4">Open the pavilion video</a>
+            </video>
+          </details>
+        </div>
+      </article>
+    </section>
+    <section class="install" id="install-in-codex" aria-labelledby="install-title">
+      <div class="shell install-content">
+        <div>
+          <h2 id="install-title">Install in Codex.</h2>
+          <p>Requires Windows, Rhino 8 and the McNeel Rhino MCP Platform connection. <a href="https://mcneel.github.io/RhinoAI/docs/getting-started/codex/">Set up the Rhino connection</a>.</p>
+        </div>
+        <div class="install-instructions">
+          <p>Copy this message into a local chat in Codex Desktop. It points Codex to the GitHub installation instructions.</p>
+          <label for="codex-install-message">Message for Codex</label>
+          <textarea id="codex-install-message" readonly rows="4">Install Sketch to Rhino in Codex. Read and follow the installation instructions at https://bkhosrowjerdi.github.io/sketch-to-rhino/install.txt</textarea>
+          <div class="install-actions">
+            <button class="button" type="button" id="copy-codex-install" hidden>Copy for Codex</button>
+            <a href="install.txt">Open installation guide</a>
+          </div>
+          <p id="copy-codex-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <p>Developed by <a href="https://github.com/bkhosrowjerdi">Behrooz Khosrowjerdi</a></p>
+    <a href="support.html">Get support</a>
+  </footer>
+</body>
+</html>
