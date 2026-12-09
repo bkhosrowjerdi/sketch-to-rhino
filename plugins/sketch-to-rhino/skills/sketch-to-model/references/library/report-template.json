@@ -1,0 +1,80 @@
+{
+  "record_version": "0.4.0",
+  "project": null,
+  "document": {
+    "path": null,
+    "session": null,
+    "units": null,
+    "absolute_tolerance": null
+  },
+  "views": [
+    {
+      "id": null,
+      "source": null,
+      "source_object_ids": [],
+      "trace_layer": null,
+      "role": null,
+      "projection": null,
+      "origin": null,
+      "basis_u": null,
+      "basis_v": null,
+      "view_direction": null,
+      "cut_plane": null,
+      "scale_reference": {
+        "drawing_distance": null,
+        "real_distance": null,
+        "units": null,
+        "uniform_scale": null
+      },
+      "image_transform": {
+        "crop": null,
+        "uniform_resize": null,
+        "rotation_degrees": null,
+        "page_rectification": null
+      },
+      "camera": {
+        "status": null,
+        "position": null,
+        "target": null,
+        "up": null,
+        "focal_length": null
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "name": null,
+      "value": null,
+      "units": null,
+      "status": null,
+      "evidence": [],
+      "depends_on": []
+    }
+  ],
+  "conflicts": [],
+  "assumptions": [],
+  "curve_repairs": [],
+  "output": {
+    "model_path": null,
+    "output_layer": null,
+    "object_ids": [],
+    "named_views": [],
+    "model_space_count": null
+  },
+  "checks": [
+    {
+      "name": null,
+      "method": null,
+      "expected": null,
+      "measured": null,
+      "units": null,
+      "tolerance": null,
+      "status": "not_tested",
+      "evidence": null,
+      "limitations": null
+    }
+  ],
+  "source_preservation": null,
+  "saved_file_readback": null,
+  "unresolved": []
+}

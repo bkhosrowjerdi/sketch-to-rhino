@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sketch-to-rhino",
+  "version": "0.4.1",
+  "description": "Trace architectural sketch photos into editable 2D Rhino curves and build 3D models from verified drawings.",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Sketch to Rhino",
+        "shortDescription": "Architectural sketch to 3D",
+        "longDescription": "Turn photos of architectural sketches or selected 2D drawings into editable Rhino geometry. Trace sketch lines, compare views, and build an early 3D concept on dedicated layers. Save the model as a .3dm file with a report of assumptions and geometry checks. Requires Windows, Rhino 8, and a configured McNeel Rhino MCP Platform connection. Designed for concept modeling and design iteration.",
+        "category": "Creativity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Trace this architectural sketch into editable 2D curves in Rhino.",
+          "Build an editable 3D concept from the drawings I selected in Rhino.",
+          "Check my Rhino connection and tell me which drawing curves are selected."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "developerName": "behrooz Khosrowjerdi",
+        "websiteURL": "https://bkhosrowjerdi.github.io/sketch-to-rhino/",
+        "supportURL": "https://bkhosrowjerdi.github.io/sketch-to-rhino/support.html"
+      },
+      "publication": {
+        "release_notes": "Version 0.4.1 adds provisional modeling assumptions that can be revised as answers arrive and saves the reference camera as a named Rhino view for later comparisons."
+      }
+    }
+  },
+  "author": {
+    "name": "behrooz Khosrowjerdi"
+  },
+  "homepage": "https://bkhosrowjerdi.github.io/sketch-to-rhino/",
+  "repository": "https://github.com/bkhosrowjerdi/sketch-to-rhino"
+}

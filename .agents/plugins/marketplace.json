@@ -1,0 +1,20 @@
+{
+  "name": "sketch-to-rhino",
+  "interface": {
+    "displayName": "Sketch to Rhino"
+  },
+  "plugins": [
+    {
+      "name": "sketch-to-rhino",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sketch-to-rhino"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

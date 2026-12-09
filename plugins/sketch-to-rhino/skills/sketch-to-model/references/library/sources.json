@@ -1,0 +1,133 @@
+{
+  "library_version": "0.2.0",
+  "sources": [
+    {
+      "id": "Architectural-Sketch-To-3D",
+      "url": "https://github.com/Petingo/Architectural-Sketch-To-3D",
+      "reviewed_commit": "64b8d8a19051f52b61a1f2de5b0c28a4223df4a4",
+      "reviewed_on": "2026-11-08",
+      "license_detected": null,
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Petingo/Architectural-Sketch-To-3D/blob/64b8d8a19051f52b61a1f2de5b0c28a4223df4a4/README.md"
+        },
+        {
+          "path": "scripts/postprocess_sketches_crop.py",
+          "url": "https://github.com/Petingo/Architectural-Sketch-To-3D/blob/64b8d8a19051f52b61a1f2de5b0c28a4223df4a4/scripts/postprocess_sketches_crop.py"
+        },
+        {
+          "path": "scripts/grasshopper_util/angle_evaluation.py",
+          "url": "https://github.com/Petingo/Architectural-Sketch-To-3D/blob/64b8d8a19051f52b61a1f2de5b0c28a4223df4a4/scripts/grasshopper_util/angle_evaluation.py"
+        }
+      ],
+      "redistributed_content": "Authored adaptation notes only; no upstream code or assets"
+    },
+    {
+      "id": "Building-Dataset-Generator",
+      "url": "https://github.com/CDInstitute/Building-Dataset-Generator",
+      "reviewed_commit": "bbec61f9037e464c3b3c00cdb33b28e82525edea",
+      "reviewed_on": "2026-11-08",
+      "license_detected": null,
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/CDInstitute/Building-Dataset-Generator/blob/bbec61f9037e464c3b3c00cdb33b28e82525edea/README.md"
+        },
+        {
+          "path": "annotation.py",
+          "url": "https://github.com/CDInstitute/Building-Dataset-Generator/blob/bbec61f9037e464c3b3c00cdb33b28e82525edea/annotation.py"
+        },
+        {
+          "path": "dataset_config.py",
+          "url": "https://github.com/CDInstitute/Building-Dataset-Generator/blob/bbec61f9037e464c3b3c00cdb33b28e82525edea/dataset_config.py"
+        },
+        {
+          "path": "cameramanager.py",
+          "url": "https://github.com/CDInstitute/Building-Dataset-Generator/blob/bbec61f9037e464c3b3c00cdb33b28e82525edea/cameramanager.py"
+        },
+        {
+          "path": "overlap_control.py",
+          "url": "https://github.com/CDInstitute/Building-Dataset-Generator/blob/bbec61f9037e464c3b3c00cdb33b28e82525edea/overlap_control.py"
+        }
+      ],
+      "redistributed_content": "Authored adaptation notes only; no upstream code or assets"
+    },
+    {
+      "id": "sketch2model",
+      "url": "https://github.com/bennyguo/sketch2model",
+      "reviewed_commit": "c1431c22e33889595bfac9e693b889fc000af6ec",
+      "reviewed_on": "2026-11-08",
+      "license_detected": "MIT",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/bennyguo/sketch2model/blob/c1431c22e33889595bfac9e693b889fc000af6ec/README.md"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/bennyguo/sketch2model/blob/c1431c22e33889595bfac9e693b889fc000af6ec/LICENSE"
+        }
+      ],
+      "redistributed_content": "Authored adaptation notes only; no upstream code or assets"
+    },
+    {
+      "id": "melendez-2019",
+      "title": "Drawing from the Model: Fundamentals of Digital Drawing, 3D Modeling, and Visual Programming in Architectural Design",
+      "author": "Frank Melendez",
+      "publisher": "Wiley",
+      "year": 2019,
+      "isbn": "978-1-119-11562-5",
+      "supplied_pdf_pages": 352,
+      "supplied_pdf_sha256": "31e6f30510cb3fbc67e933e34d4d8968d759f4a0ac4cc702e1e4933a17ed3d0e",
+      "reviewed_on": "2026-11-08",
+      "scope": "Relevant sections, not a claim of exhaustive book review",
+      "locators": [
+        {
+          "sections": "1.3 Drawing and Projection",
+          "printed_pages": "13-14",
+          "pdf_pages": "27-28"
+        },
+        {
+          "sections": "4.1 Surface Types; 4.3 Units and Scale",
+          "printed_pages": "72, 79",
+          "pdf_pages": "86, 93"
+        },
+        {
+          "sections": "5.1 Drafting; 5.4 Working with Lines and Planar Curves",
+          "printed_pages": "81, 92-94",
+          "pdf_pages": "95, 106-108"
+        },
+        {
+          "sections": "6.1 Solid Models; 6.4 Modeling NURBS Surfaces",
+          "printed_pages": "101-102, 109-111",
+          "pdf_pages": "115-116, 123-125"
+        },
+        {
+          "sections": "8.1 Architectural Projections",
+          "printed_pages": "130-135",
+          "pdf_pages": "144-149"
+        },
+        {
+          "sections": "8.3 Clipping Planes; 8.4 Orthographic Projections",
+          "printed_pages": "140-144",
+          "pdf_pages": "154-158"
+        },
+        {
+          "sections": "10.1 Parameters and Constraints",
+          "printed_pages": "195-197",
+          "pdf_pages": "209-211"
+        }
+      ],
+      "visual_review": [
+        {
+          "pdf_page": 144,
+          "printed_page": 130,
+          "figure": "8.3",
+          "purpose": "Confirm plan-to-section alignment and cut directions"
+        }
+      ],
+      "redistributed_content": "Authored method notes and bibliographic locators only; no PDF, extracted text or illustrations"
+    }
+  ]
+}

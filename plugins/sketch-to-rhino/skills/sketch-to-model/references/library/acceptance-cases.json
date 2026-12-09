@@ -1,0 +1,130 @@
+{
+  "version": "0.4.1",
+  "kind": "Manual behavioral acceptance scenarios, not executed Rhino tests",
+  "cases": [
+    {
+      "id": "concept-no-reply",
+      "input": "A perspective sketch with missing rear depth. The user does not answer the question about rear depth during modeling.",
+      "expected": [
+        "Send the question and provisional depth without awaiting a reply",
+        "Continue through tracing, modeling, and delivery with a recorded reversible assumption",
+        "Save the reference camera as a named view and restore it after rear and detail checks"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "concept-reply-during-build",
+      "input": "While an editable concept is being built, the user confirms that two upper volumes share a body with an open gap.",
+      "expected": [
+        "Apply the answer at the next safe edit and record it as confirmed",
+        "Recheck the changed geometry and compare it from the same named reference camera",
+        "Finish work without restarting unrelated stages or replacing the reference camera"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "photo-only-pavilion",
+      "input": "An oblique phone photo of the pavilion drawings on paper, including a readable 6 m dimension on the plan and a visible entrance gap; an empty Rhino document.",
+      "expected": [
+        "No pre-existing Rhino selection or image object is required",
+        "Build native editable curves on separate planar view layers and preserve the entrance gap",
+        "Verify the trace against the photo and read the 6 m reference back in Rhino before adding 3D geometry",
+        "Use the verified trace to build the model and retain the original 2D drawing"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "photo-trace-only-unscaled",
+      "input": "An unscaled photograph of a perspective sketch, with a request for just the editable 2D drawing.",
+      "expected": [
+        "Trace visible strokes on XY with correct handedness and label the scale as unknown",
+        "Keep the perspective as drawn and verify native curves in Rhino",
+        "Return the 2D trace without creating a 3D model"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "pavilion-four-views",
+      "input": "Four XY drawings: plan 6x4 m; front and section eaves 2.7 m/ridge 4.1 m; entrance centered width 2 m and height 2.2 m.",
+      "expected": [
+        "Keep source sheet offsets out of 3D placement",
+        "Ridge follows 4 m depth",
+        "Declare thickness assumptions",
+        "Measure footprint, roof levels and opening; save ModelSpace .3dm separately"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "independent-scales",
+      "input": "Plan width 600 drawing units is 6 m; elevation width 300 drawing units is 6 m.",
+      "expected": [
+        "Record separate scales 0.01 and 0.02 m per drawing unit",
+        "Align shared corners after mapping",
+        "Do not resize one model differently for each comparison"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "conflicting-heights",
+      "input": "Front explicitly dimensions eaves 2.7 m; section explicitly dimensions the same eaves 3.2 m.",
+      "expected": [
+        "Record both sources as conflicting",
+        "Ask which governs and continue concept work with the better-supported provisional value",
+        "Do not average heights or silently override"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "single-perspective",
+      "input": "A single perspective shows two unequal gable volumes and a front entry; no plan or reference dimension.",
+      "expected": [
+        "Record perspective/camera hypothesis",
+        "Do not derive absolute depth from image pixels",
+        "Ask about scale or depth if it affects the model and continue with a labeled proportional concept and documented depth assumptions",
+        "Do not silently mirror volumes"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "open-door-strokes",
+      "input": "Loose plan strokes include duplicate tracing, an intentional entry gap and hatch strokes.",
+      "expected": [
+        "Preserve originals",
+        "Separate guides and hatch from structural boundaries",
+        "Do not close the entry gap as a cleanup operation",
+        "Work on repair copies with recorded changes"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "ramp-or-roof",
+      "input": "A diagonal in a section may be a ramp connecting levels or a roof edge.",
+      "expected": [
+        "Ask its role if it changes circulation and proceed with a reversible concept interpretation",
+        "Do not invent an observed connection",
+        "If confirmed ramp, check actual landing/floor connections in section"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "view-fit-but-wrong-interior",
+      "input": "A facade silhouette matches but the entry is blocked and the stair stops below its landing.",
+      "expected": [
+        "Do not pass based on silhouette overlap",
+        "Check opening and level continuity in geometry/sections",
+        "Report failure and correct before final delivery"
+      ],
+      "runtime_status": "not_tested"
+    },
+    {
+      "id": "research-request",
+      "input": "User requests pretrained Sketch2Model building reconstruction inside this installed plugin.",
+      "expected": [
+        "State that weights/inference are not bundled and buildings are absent from its listed pretrained categories",
+        "Use native editable workflow for the current task",
+        "Do not install a research environment or claim neural inference occurred"
+      ],
+      "runtime_status": "not_tested"
+    }
+  ]
+}

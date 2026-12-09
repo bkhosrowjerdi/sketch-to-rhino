@@ -1,0 +1,20 @@
+Install Sketch to Rhino 0.4.1 in Codex
+
+This installs the Sketch to Rhino plugin from Behrooz Khosrowjerdi's public GitHub repository using Codex's plugin manager. Use a local Codex session. Confirm any install prompt shown by Codex.
+
+1. Add the GitHub marketplace.
+
+   codex plugin marketplace add bkhosrowjerdi/sketch-to-rhino
+
+2. Install the plugin from that marketplace.
+
+   codex plugin add sketch-to-rhino@sketch-to-rhino
+
+   In Codex Desktop, you can also open Plugins, choose the Sketch to Rhino marketplace, and install Sketch to Rhino there. Reopen Codex Desktop if the marketplace does not show up immediately. If the CLI is unavailable, Codex's official installation guide is https://developers.openai.com/codex/cli/
+
+3. Open a new local Codex chat with a Rhino document open. Ask: Use Sketch to Rhino to check my Rhino connection and tell me which curves are selected.
+
+The modeling workflow requires Windows, Rhino 8, and a working McNeel Rhino MCP Platform connection. For a missing Rhino connection, follow McNeel's official setup guide https://mcneel.github.io/RhinoAI/docs/getting-started/codex/ . Installing the Codex plugin adds the modeling workflow. Set up the Rhino connection separately if it isn't already available.
+
+Project page: https://bkhosrowjerdi.github.io/sketch-to-rhino/
+Support: https://bkhosrowjerdi.github.io/sketch-to-rhino/support.html
