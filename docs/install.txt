@@ -1,6 +1,6 @@
-Install Sketch to Rhino 0.4.1 in Codex
+Install BeForm Rhino MCP 0.4.1 in Codex
 
-This installs the Sketch to Rhino plugin from Behrooz Khosrowjerdi's public GitHub repository using Codex's plugin manager. Use a local Codex session. Confirm any install prompt shown by Codex.
+This installs BeForm Rhino MCP from Behrooz Khosrowjerdi's public GitHub repository using Codex's plugin manager. Use a local Codex session. Confirm any install prompt shown by Codex.
 
 1. Add the GitHub marketplace.
 
@@ -10,7 +10,7 @@ This installs the Sketch to Rhino plugin from Behrooz Khosrowjerdi's public GitH
 
    codex plugin add sketch-to-rhino@sketch-to-rhino
 
-   In Codex Desktop, you can also open Plugins, choose the Sketch to Rhino marketplace, and install Sketch to Rhino there. Reopen Codex Desktop if the marketplace does not show up immediately. If the CLI is unavailable, Codex's official installation guide is https://developers.openai.com/codex/cli/
+   In Codex Desktop, you can also open Plugins and install the current build, listed as Sketch to Rhino under the Sketch to Rhino marketplace. Reopen Codex Desktop if the marketplace does not show up immediately. If the CLI is unavailable, Codex's official installation guide is https://developers.openai.com/codex/cli/
 
 3. Open a new local Codex chat with a Rhino document open. Ask: Use Sketch to Rhino to check my Rhino connection and tell me which curves are selected.
 
